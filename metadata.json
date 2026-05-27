@@ -1,0 +1,6 @@
+{
+  "name": "Pune Bhim Shakti Sanghatan",
+  "description": "A premium community-focused social and organizing platform for Pune Bhim Shakti Sanghatan, featuring multi-role access, village feeds, announcements, events, jobs, and bilingual English/Marathi support.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
